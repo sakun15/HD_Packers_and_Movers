@@ -1,0 +1,416 @@
+/* =========================
+   ABOUT HERO
+========================= */
+
+.about-hero{
+    padding:180px 80px 120px;
+    text-align:center;
+}
+
+.about-hero h1{
+    font-size:72px;
+    line-height:1.1;
+    margin:20px 0 30px;
+}
+
+.about-intro{
+    max-width:850px;
+    margin:auto;
+    color:#aaa;
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* =========================
+   OUR STORY
+========================= */
+
+.our-story{
+    padding:120px 80px;
+}
+
+.story-content{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.story-content h2{
+    font-size:56px;
+    margin:20px 0 30px;
+}
+
+.story-content p{
+    color:#aaa;
+    line-height:1.9;
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.about-stats{
+    padding:100px 80px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.stat-card{
+    background:#0d0d0d;
+    border:1px solid rgba(217,177,95,.15);
+    border-radius:24px;
+    padding:40px;
+    text-align:center;
+}
+
+.stat-card h2{
+    font-size:48px;
+    color:#d9b15f;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:#aaa;
+}
+
+/* =========================
+   TRUST SECTION
+========================= */
+
+.trust-section{
+    padding:120px 80px;
+    text-align:center;
+}
+
+.trust-section h2{
+    font-size:56px;
+    margin:20px 0 60px;
+}
+
+.trust-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.trust-card{
+    background:#0d0d0d;
+    border:1px solid rgba(217,177,95,.15);
+    border-radius:24px;
+    padding:35px;
+    transition:.3s;
+}
+
+.trust-card:hover{
+    transform:translateY(-8px);
+    border-color:#d9b15f;
+}
+
+.trust-card h3{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.trust-card p{
+    color:#aaa;
+    line-height:1.8;
+}
+
+/* =========================
+   CTA
+========================= */
+
+.about-cta{
+    padding:140px 80px;
+    text-align:center;
+}
+
+.about-cta h2{
+    font-size:64px;
+    margin-bottom:20px;
+}
+
+.about-cta p{
+    color:#aaa;
+    max-width:700px;
+    margin:0 auto 40px;
+    line-height:1.8;
+    font-size:20px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .about-hero{
+        padding:140px 25px 80px;
+    }
+
+    .about-hero h1{
+        font-size:48px;
+    }
+
+    .story-content h2,
+    .trust-section h2,
+    .about-cta h2{
+        font-size:40px;
+    }
+
+    .about-stats{
+        grid-template-columns:1fr;
+        padding:80px 25px;
+    }
+
+    .trust-grid{
+        grid-template-columns:1fr;
+    }
+
+    .our-story,
+    .trust-section,
+    .about-cta{
+        padding:80px 25px;
+    }
+
+}
+
+.about-content{
+    max-width:1100px;
+    margin:auto;
+    padding:120px 80px;
+}
+
+.about-block{
+    margin-bottom:80px;
+}
+
+.about-block h2{
+    font-size:52px;
+    margin:20px 0;
+}
+
+.about-block p,
+.about-block li{
+    color:#aaa;
+    font-size:18px;
+    line-height:1.9;
+}
+
+.about-block ul{
+    padding-left:25px;
+}
+
+.about-block li{
+    margin-bottom:15px;
+}
+
+.about-stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    margin-top:80px;
+}
+
+.stat-box{
+    background:#0f0f0f;
+    border:1px solid rgba(240,185,95,0.25);
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+}
+
+.stat-box h3{
+    color:#f0b95f;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    color:#aaa;
+}
+
+.cta-buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    margin-top:40px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    margin-top:40px;
+}
+
+.company-values{
+    padding:120px 80px;
+    text-align:center;
+}
+
+.company-values h2{
+    font-size:56px;
+    margin:20px 0 60px;
+}
+
+.values-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.value-card{
+    background:#0f0f0f;
+    border:1px solid rgba(240,185,95,0.2);
+    border-radius:20px;
+    padding:35px;
+    transition:0.3s;
+}
+
+.value-card:hover{
+    transform:translateY(-8px);
+    border-color:#f0b95f;
+}
+
+.value-card h3{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.value-card p{
+    color:#aaa;
+    line-height:1.7;
+}
+
+.process-section{
+    padding:120px 80px;
+    text-align:center;
+}
+
+.process-section h2{
+    font-size:56px;
+    margin:20px 0 60px;
+}
+
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.process-card{
+    background:#0f0f0f;
+    border:1px solid rgba(240,185,95,0.2);
+    border-radius:20px;
+    padding:40px 30px;
+    transition:0.3s;
+}
+
+.process-card:hover{
+    transform:translateY(-8px);
+    border-color:#f0b95f;
+}
+
+.process-card span{
+    display:block;
+    font-size:48px;
+    font-weight:700;
+    color:#f0b95f;
+    margin-bottom:20px;
+}
+
+.process-card h3{
+    margin-bottom:15px;
+}
+
+.process-card p{
+    color:#aaa;
+    line-height:1.7;
+}
+
+.nav-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    animation:fadeIn .5s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media (max-width:768px){
+
+    .about-hero h1{
+        font-size:48px;
+    }
+
+    .about-stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .trust-grid{
+        grid-template-columns:1fr;
+    }
+
+    .values-grid{
+        grid-template-columns:1fr;
+    }
+
+    .process-grid{
+        grid-template-columns:1fr;
+    }
+
+    .company-values,
+    .process-section,
+    .trust-section,
+    .about-cta{
+        padding:80px 20px;
+    }
+
+    .company-values h2,
+    .process-section h2,
+    .trust-section h2,
+    .about-cta h2{
+        font-size:36px;
+    }
+
+    .about-content{
+        padding:80px 20px;
+    }
+
+    .about-block h2{
+        font-size:36px;
+    }
+
+    nav ul{
+        display:none;
+    }
+
+    .nav-btn{
+        display:none;
+    }
+}
