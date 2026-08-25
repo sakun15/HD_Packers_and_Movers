@@ -1,8 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
+<!-- ══ TRACKING — replace both IDs, then delete the two comment lines ══
+     GA4        : G-XXXXXXXXXX     (analytics.google.com)
+     Google Ads : AW-XXXXXXXXXX    (Ads → Goals → Conversions)
+     Nothing you spend is measurable until this is switched on.
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config','G-XXXXXXXXXX');
+  gtag('config','AW-XXXXXXXXXX');
+</script>
+     ══════════════════════════════════════════════════════════════ -->
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=1200">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Page Not Found | HD Packers & Movers</title>
 
     <link rel="icon" type="image/png" href="images/favicon2.png">
@@ -56,6 +70,7 @@
             box-shadow:0 10px 30px rgba(217,177,95,0.3);
         }
     </style>
+  <link rel="stylesheet" href="mobile-fix.css">
 </head>
 <body>
 
@@ -66,5 +81,7 @@
     Back To Home
 </a>
 
+
+<script src="enhance.js"></script>
 </body>
 </html>

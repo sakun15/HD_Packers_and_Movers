@@ -1,14 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
+<!-- ══ TRACKING — replace both IDs, then delete the two comment lines ══
+     GA4        : G-XXXXXXXXXX     (analytics.google.com)
+     Google Ads : AW-XXXXXXXXXX    (Ads → Goals → Conversions)
+     Nothing you spend is measurable until this is switched on.
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config','G-XXXXXXXXXX');
+  gtag('config','AW-XXXXXXXXXX');
+</script>
+     ══════════════════════════════════════════════════════════════ -->
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=1200">
-    <title>Contact HD Packers & Movers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Contact HD Packers &amp; Movers, Indore | Free Quote</title>
+  <meta name="description" content="Call +91 93017 61199 or WhatsApp us for a free survey and written moving quote. Office at Dewas Naka, Indore, Madhya Pradesh.">
+  <link rel="canonical" href="https://hdpackersandmovers.in/contact.html">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact HD Packers & Movers, Indore | Free Quote">
+  <meta property="og:description" content="Call +91 93017 61199 or WhatsApp us for a free survey and written moving quote. Office at Dewas Naka, Indore, Madhya Pradesh.">
+  <meta property="og:image" content="https://hdpackersandmovers.in/images/Packing5.webp">
+  <meta property="og:url" content="https://hdpackersandmovers.in/contact.html">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
 
     <link rel="icon" type="image/png" href="images/favicon2.png">
 
     <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="mobile-fix.css">
 </head>
 <body>
     <nav>
@@ -68,17 +96,18 @@
 
     <h2>Tell Us About Your Move</h2>
 
-    <form class="contact-form" id="contactForm">
+    <p class="hd-ok" style="display:none;background:#123f2c;border:1px solid #2f8f66;color:#8ff0c4;padding:14px;border-radius:12px;margin-bottom:14px;font-weight:600">Got it — we’ll message you shortly. Check WhatsApp.</p>
+    <form class="contact-form" id="contactForm" data-hd-form novalidate>
 
-        <input type="text" placeholder="Full Name" required>
+        <input type="text" name="name" placeholder="Full Name" required>
 
-        <input type="tel" placeholder="Phone Number" required maxlength="10">
+        <input type="tel" name="phone" placeholder="Phone Number" required maxlength="10">
 
-        <input type="text" placeholder="Moving From">
+        <input type="text" name="from" placeholder="Moving From">
 
-        <input type="text" placeholder="Moving To">
+        <input type="text" name="to" placeholder="Moving To">
 
-        <select>
+        <select name="service">
             <option value="">Select Service</option>
             <option>House Shifting</option>
             <option>Office Relocation</option>
@@ -87,7 +116,7 @@
             <option>Other</option>
         </select>
 
-        <textarea placeholder="Tell us about your move"></textarea>
+        <textarea name="message" placeholder="Tell us about your move"></textarea>
 
         <button type="submit">
             Get Free Quote
@@ -159,49 +188,27 @@
 
     <div class="footer-bottom">
         © 2026 HD Packers & Movers. All Rights Reserved.
+        &middot; <a href="privacy.html" style="color:#8a8a8a">Privacy</a> &middot; <a href="terms.html" style="color:#8a8a8a">Terms</a>
     </div>
 
 </footer>
 
-<script>
-const contactForm = document.getElementById("contactForm");
 
-contactForm.addEventListener("submit", function(e){
-    e.preventDefault();
 
-    const name = contactForm.querySelectorAll("input")[0].value;
-    const phone = contactForm.querySelectorAll("input")[1].value;
 
-    if (!/^\d{10}$/.test(phone)) {
-        alert("Please enter a valid 10-digit phone number.");
-        return;
-    }
+<!-- Sticky mobile call bar — hidden on desktop by mobile-fix.css -->
+<div class="hd-sticky">
+  <a class="call" href="tel:+91919301761199">&#128222; Call Now</a>
+  <a class="wa" href="https://wa.me/919301761199?text=Hi%20HD%20Packers%2C%20I%20want%20a%20moving%20quote." target="_blank" rel="noopener">WhatsApp</a>
+</div>
 
-    const from = contactForm.querySelectorAll("input")[2].value;
-    const to = contactForm.querySelectorAll("input")[3].value;
-    const service = contactForm.querySelector("select").value;
-    const message = contactForm.querySelector("textarea").value;
-
-    const whatsappMessage =
-`Hello HD Packers & Movers,
-
-Name: ${name}
-Phone: ${phone}
-Service: ${service}
-Moving From: ${from}
-Moving To: ${to}
-Message: ${message}
-
-Please provide a quotation.`;
-
-    const encodedMessage = encodeURIComponent(whatsappMessage);
-
-    window.open(
-        `https://wa.me/919301761199?text=${encodedMessage}`,
-        "_blank"
-    );
-});
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much does shifting cost?","acceptedAnswer":{"@type":"Answer","text":"Pricing depends on distance, volume of goods and the services required. We do a free survey and give a written quote before any work begins."}},
+{"@type":"Question","name":"Do you provide packing materials?","acceptedAnswer":{"@type":"Answer","text":"Yes. We supply corrugated sheets, bubble wrap, cartons and wooden crating for fragile items as part of the packing service."}},
+{"@type":"Question","name":"Do you transport cars and bikes?","acceptedAnswer":{"@type":"Answer","text":"Yes, we offer secure car and bike transportation with door pickup and delivery across India."}}]}
 </script>
 
+<script src="enhance.js"></script>
 </body>
 </html>

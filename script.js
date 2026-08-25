@@ -24,55 +24,7 @@ if (quoteBtn && quoteModal && closeModal) {
 
 }
 
-// ============================
-// QUOTE FORM SUBMISSION
-// ============================
-
-const form = document.querySelector(".quote-content form");
-
-if (form) {
-
-    form.addEventListener("submit", function(e){
-
-        e.preventDefault();
-
-        const name = form.querySelectorAll("input")[0].value;
-        const phone = form.querySelectorAll("input")[1].value;
-
-        if (!/^\d{10}$/.test(phone)) {
-            alert("Please enter a valid 10-digit phone number.");
-            return;
-        }
-
-        const service = form.querySelector("select").value;
-        const from = form.querySelectorAll("input")[2].value;
-        const to = form.querySelectorAll("input")[3].value;
-        const date = form.querySelectorAll("input")[4].value;
-        const requirement = form.querySelector("textarea").value;
-
-        const whatsappMessage =
-`Hello HD Packers & Movers,
-
-Name: ${name}
-Phone: ${phone}
-Service: ${service}
-Moving From: ${from}
-Moving To: ${to}
-Move Date: ${date}
-Other Requirement: ${requirement}
-
-Please provide a quotation.`;
-
-        const encodedMessage = encodeURIComponent(whatsappMessage);
-
-        window.open(
-            `https://wa.me/919301761199?text=${encodedMessage}`,
-            "_blank"
-        );
-
-    });
-
-}
+// Form submission now handled by enhance.js (saves the lead, then opens WhatsApp)
 
 // ============================
 // TESTIMONIALS

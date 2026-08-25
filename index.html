@@ -1,14 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
+<!-- ══ TRACKING — replace both IDs, then delete the two comment lines ══
+     GA4        : G-XXXXXXXXXX     (analytics.google.com)
+     Google Ads : AW-XXXXXXXXXX    (Ads → Goals → Conversions)
+     Nothing you spend is measurable until this is switched on.
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config','G-XXXXXXXXXX');
+  gtag('config','AW-XXXXXXXXXX');
+</script>
+     ══════════════════════════════════════════════════════════════ -->
+
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=1200">
-  <title>HD Packers & Movers | Packers and Movers in Indore</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Packers and Movers in Indore | HD Packers &amp; Movers</title>
+  <meta name="description" content="HD Packers & Movers, Indore. House shifting, office relocation and car transport across India. Free survey, written quote, GST invoice. Call +91 93017 61199.">
+  <link rel="canonical" href="https://hdpackersandmovers.in/">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Packers and Movers in Indore | HD Packers & Movers">
+  <meta property="og:description" content="HD Packers & Movers, Indore. House shifting, office relocation and car transport across India. Free survey, written quote, GST invoice. Call +91 93017 61199.">
+  <meta property="og:image" content="https://hdpackersandmovers.in/images/Packing5.webp">
+  <meta property="og:url" content="https://hdpackersandmovers.in/">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
 
   <link rel="icon" type="image/png" href="images/favicon2.png">
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="Services.css">
+  <link rel="stylesheet" href="mobile-fix.css">
 </head>
 <body>
 
@@ -101,33 +129,19 @@
         <div class="work-carousel">
 
             <!-- PHOTOS -->
-            <video autoplay muted loop playsinline>
-                <source src="Videos/video-1.mp4" type="video/mp4">
-            </video>
+            <video muted loop playsinline preload="none" poster="Videos/posters/video-1.jpg" data-src="Videos/video-1.mp4"></video>
             <img src="images/Packing5.webp" loading="lazy" alt="Packing Service">
-            <video autoplay muted loop playsinline>
-                <source src="Videos/Video-2.mp4" type="video/mp4">
-            </video>
+            <video muted loop playsinline preload="none" poster="Videos/posters/Video-2.jpg" data-src="Videos/Video-2.mp4"></video>
             <img src="images/Packing17.webp" loading="lazy" alt="Packing Service">
-            <video autoplay muted loop playsinline>
-                <source src="Videos/Video-3.mp4" type="video/mp4">
-            </video>
+            <video muted loop playsinline preload="none" poster="Videos/posters/Video-3.jpg" data-src="Videos/Video-3.mp4"></video>
             <img src="images/Packing19.webp" loading="lazy" alt="Packing Service">
-             <video autoplay muted loop playsinline>
-                <source src="Videos/Video-4.MP4" type="video/mp4">
-            </video>
+             <video muted loop playsinline preload="none" poster="Videos/posters/Video-4.jpg" data-src="Videos/Video-4.MP4"></video>
             <img src="images/Packing20.webp" loading="lazy" alt="Packing Service">
-            <video autoplay muted loop playsinline>
-                <source src="Videos/Video-5 (1).mp4" type="video/mp4">
-            </video>
+            <video muted loop playsinline preload="none" poster="Videos/posters/Video-5 (1).jpg" data-src="Videos/Video-5 (1).mp4"></video>
             <img src="images/Packing23.webp" loading="lazy" alt="Packing Service">
-            <video autoplay muted loop playsinline>
-                <source src="Videos/Video-6.mp4" type="video/mp4">
-            </video>
+            <video muted loop playsinline preload="none" poster="Videos/posters/Video-6.jpg" data-src="Videos/Video-6.mp4"></video>
             <img src="images/Packing16.webp" loading="lazy" alt="Packing Service">
-            <video autoplay muted loop playsinline>
-                <source src="Videos/Video-7.mp4" type="video/mp4">
-            </video>
+            <video muted loop playsinline preload="none" poster="Videos/posters/Video-7.jpg" data-src="Videos/Video-7.mp4"></video>
 
 
             <!-- VIDEOS -->
@@ -357,6 +371,7 @@
 
     <div class="footer-bottom">
         © 2026 HD Packers & Movers. All Rights Reserved.
+        &middot; <a href="privacy.html" style="color:#8a8a8a">Privacy</a> &middot; <a href="terms.html" style="color:#8a8a8a">Terms</a>
     </div>
 
 </footer>
@@ -370,19 +385,20 @@
 
         <h2>Get Free Quote</h2>
 
-        <form>
+        <p class="hd-ok" style="display:none;background:#123f2c;border:1px solid #2f8f66;color:#8ff0c4;padding:14px;border-radius:12px;margin-bottom:14px;font-weight:600">Got it — we’ll message you shortly. Check WhatsApp.</p>
+        <form data-hd-form novalidate>
 
-            <input type="text" placeholder="Full Name" required>
+            <input type="text" name="name" placeholder="Full Name" required>
 
-            <input type="tel" placeholder="Phone Number" required maxlength="10">
+            <input type="tel" name="phone" placeholder="Phone Number" required maxlength="10">
 
-            <input type="text" placeholder="Moving From">
+            <input type="text" name="from" placeholder="Moving From">
 
-            <input type="text" placeholder="Moving To">
+            <input type="text" name="to" placeholder="Moving To">
 
-            <input type="date">
+            <input type="date" name="date">
 
-            <select>
+            <select name="service">
     <option value="">Select Service (Optional)</option>
     <option>Home Relocation</option>
     <option>Office Relocation</option>
@@ -390,7 +406,7 @@
     <option>Storage Service</option>
 </select>
 
-<textarea placeholder="Any Other Requirement?"></textarea>
+<textarea name="message" placeholder="Any Other Requirement?"></textarea>
 
             <button type="submit">Get My Quote</button>
 
@@ -400,5 +416,28 @@
 
 </div>
 <script src="script.js"></script>
+
+<!-- Sticky mobile call bar — hidden on desktop by mobile-fix.css -->
+<div class="hd-sticky">
+  <a class="call" href="tel:+91919301761199">&#128222; Call Now</a>
+  <a class="wa" href="https://wa.me/919301761199?text=Hi%20HD%20Packers%2C%20I%20want%20a%20moving%20quote." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MovingCompany",
+"name":"HD Packers & Movers","url":"https://hdpackersandmovers.in/","image":"https://hdpackersandmovers.in/images/Packing5.webp",
+"telephone":"+91-93017-61199","priceRange":"₹₹",
+"address":{"@type":"PostalAddress","streetAddress":"126, Kataria Complex, Near Metro Wholesale, Dewas Naka","addressLocality":"Indore","addressRegion":"Madhya Pradesh","postalCode":"452010","addressCountry":"IN"},
+"geo":{"@type":"GeoCoordinates","latitude":22.7814679,"longitude":75.9008401},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"21:00"}],
+"areaServed":[{"@type":"City","name":"Indore"},{"@type":"City","name":"Bhopal"},{"@type":"City","name":"Pune"},{"@type":"City","name":"Mumbai"},{"@type":"City","name":"Bengaluru"},{"@type":"City","name":"Delhi"},{"@type":"City","name":"Hyderabad"},{"@type":"City","name":"Ahmedabad"}],
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Relocation services","itemListElement":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"House shifting"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Office relocation"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Car and bike transport"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Storage"}}]}}
+</script>
+
+<script src="enhance.js"></script>
 </body>
 </html>
